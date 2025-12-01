@@ -1,4 +1,4 @@
-name: prac
+name: saint_select_solo
 description: A new Flutter project.
 
 # The following line prevents the package from being accidentally published to
@@ -102,6 +102,10 @@ flutter:
     - assets/pdfs/
     - assets/jsons/
 
+  fonts:
+    - family: SaintsSelectIcons
+      fonts:
+        - asset: assets/fonts/SaintsSelectIcons.ttf
 
 
   # An image asset can refer to one or more resolution-specific "variants", see

@@ -1,4 +1,4 @@
-package com.mycompany.prac
+package com.mycompany.saintselectsolo
 
 import io.flutter.embedding.android.FlutterActivity
 
